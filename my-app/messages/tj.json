@@ -1,0 +1,94 @@
+{
+  "Sidebar": {
+    "dashboard": "Панели идоракунӣ",
+    "clients": "Мизоҷон",
+    "settings": "Танзимотҳо",
+    "logout": "Баромадан",
+    "examProject": "Лоиҳаи Имтиҳонӣ"
+  },
+  "Header": {
+    "dashboard": "Панели идоракунӣ",
+    "clients": "Мизоҷон",
+    "settings": "Танзимотҳо"
+  },
+  "Dashboard": {
+    "overview": "Хулосаи панел",
+    "welcome": "Хуш омадед! Инҳо навгониҳои имрӯз мебошанд.",
+    "exportReport": "Содироти ҳисобот",
+    "newDeal": "Аҳдномаи нав",
+    "totalClients": "Ҳамаи мизоҷон",
+    "activeProjects": "Лоиҳаҳои фаъол",
+    "newLeads": "Мизоҷони нав",
+    "revenue": "Даромад",
+    "recentClients": "Мизоҷони охирин",
+    "viewAll": "Дидани ҳама",
+    "name": "Ном",
+    "company": "Ширкат",
+    "contact": "Тамос",
+    "age": "Синну сол",
+    "status": "Ҳолат",
+    "active": "Фаъол",
+    "activityFeed": "Навигариҳо",
+    "addedNewClient": "Мизоҷи нав илова шуд",
+    "minsAgo": "дақиқа пеш",
+    "hoursAgo": "соат пеш"
+  },
+  "Clients": {
+    "title": "Мизоҷон",
+    "subtitle": "Идоракунии базаи мизоҷон ва муносибатҳо",
+    "addClient": "Иловаи мизоҷ",
+    "searchPlaceholder": "Ҷустуҷӯ аз рӯи ном ё почта...",
+    "edit": "Ислоҳ кардан",
+    "delete": "Нест кардан",
+    "confirmDelete": "Шумо мутмаин ҳастед, ки ин мизоҷро нест кунед?",
+    "noClientsFound": "Ягон мизоҷ ёфт нашуд."
+  },
+  "ClientDetails": {
+    "backToList": "Бозгашт ба рӯйхат",
+    "editDetails": "Ислоҳи маълумот",
+    "age": "Синну сол",
+    "location": "Макон",
+    "email": "Почтаи эл.",
+    "phone": "Телефон",
+    "company": "Номи ширкат",
+    "id": "ID Мизоҷ",
+    "tabs": {
+      "personalInfo": "Маълумоти шахсӣ",
+      "todos": "Вазифаҳо",
+      "posts": "Постҳои охирин"
+    },
+    "completed": "Иҷрошуда",
+    "pending": "Дар интизор",
+    "loading": "Боргирӣ..."
+  },
+  "ClientModal": {
+    "editTitle": "Ислоҳи мизоҷ",
+    "addTitle": "Иловаи мизоҷ",
+    "fullName": "Номи пурра",
+    "fullNamePlaceholder": "Аҳмад Солиев",
+    "email": "Почтаи эл.",
+    "emailPlaceholder": "ahmad@example.com",
+    "phone": "Телефон",
+    "phonePlaceholder": "+992 900 123 456",
+    "company": "Ширкат",
+    "companyPlaceholder": "Сомон Тех",
+    "location": "Макон",
+    "locationPlaceholder": "Душанбе, Тоҷикистон",
+    "age": "Синну сол",
+    "cancel": "Бекор кардан",
+    "saveChanges": "Сабт кардан",
+    "createClient": "Сохтани мизоҷ"
+  },
+  "Settings": {
+    "title": "Танзимотҳо",
+    "subtitle": "Идоракунии танзимот ва намуди зоҳирӣ",
+    "appearance": "Намуди зоҳирӣ",
+    "theme": "Мавзӯъ",
+    "themeDesc": "Мавзӯи писандидаи худро барои панел интихоб кунед.",
+    "light": "Равшан",
+    "dark": "Торик",
+    "system": "Системавӣ",
+    "save": "Сабт кардан",
+    "cancel": "Бекор кардан"
+  }
+}

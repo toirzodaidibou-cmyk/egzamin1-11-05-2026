@@ -1,0 +1,94 @@
+{
+  "Sidebar": {
+    "dashboard": "Панель управления",
+    "clients": "Клиенты",
+    "settings": "Настройки",
+    "logout": "Выйти",
+    "examProject": "Экзаменационный Проект"
+  },
+  "Header": {
+    "dashboard": "Панель управления",
+    "clients": "Клиенты",
+    "settings": "Настройки"
+  },
+  "Dashboard": {
+    "overview": "Обзор панели",
+    "welcome": "С возвращением! Вот что происходит сегодня.",
+    "exportReport": "Экспорт отчета",
+    "newDeal": "Новая сделка",
+    "totalClients": "Всего клиентов",
+    "activeProjects": "Активные проекты",
+    "newLeads": "Новые лиды",
+    "revenue": "Доход",
+    "recentClients": "Последние клиенты",
+    "viewAll": "Смотреть все",
+    "name": "Имя",
+    "company": "Компания",
+    "contact": "Контакты",
+    "age": "Возраст",
+    "status": "Статус",
+    "active": "Активен",
+    "activityFeed": "Лента активности",
+    "addedNewClient": "Добавлен новый клиент",
+    "minsAgo": "мин назад",
+    "hoursAgo": "часов назад"
+  },
+  "Clients": {
+    "title": "Клиенты",
+    "subtitle": "Управление базой клиентов и отношениями",
+    "addClient": "Добавить клиента",
+    "searchPlaceholder": "Поиск по имени или почте...",
+    "edit": "Редактировать",
+    "delete": "Удалить",
+    "confirmDelete": "Вы уверены, что хотите удалить этого клиента?",
+    "noClientsFound": "Клиенты не найдены."
+  },
+  "ClientDetails": {
+    "backToList": "Назад к списку",
+    "editDetails": "Редактировать",
+    "age": "Возраст",
+    "location": "Локация",
+    "email": "Эл. почта",
+    "phone": "Телефон",
+    "company": "Название компании",
+    "id": "ID Клиента",
+    "tabs": {
+      "personalInfo": "Личная инфо.",
+      "todos": "Задачи",
+      "posts": "Недавние посты"
+    },
+    "completed": "Завершено",
+    "pending": "В ожидании",
+    "loading": "Загрузка..."
+  },
+  "ClientModal": {
+    "editTitle": "Редактировать клиента",
+    "addTitle": "Добавить клиента",
+    "fullName": "Полное имя",
+    "fullNamePlaceholder": "Иван Иванов",
+    "email": "Эл. почта",
+    "emailPlaceholder": "ivan@example.com",
+    "phone": "Телефон",
+    "phonePlaceholder": "+7 999 123 45 67",
+    "company": "Компания",
+    "companyPlaceholder": "Рога и Копыта",
+    "location": "Локация",
+    "locationPlaceholder": "Москва, РФ",
+    "age": "Возраст",
+    "cancel": "Отмена",
+    "saveChanges": "Сохранить",
+    "createClient": "Создать клиента"
+  },
+  "Settings": {
+    "title": "Настройки",
+    "subtitle": "Управление предпочтениями и внешним видом",
+    "appearance": "Внешний вид",
+    "theme": "Тема",
+    "themeDesc": "Выберите предпочитаемую тему для панели.",
+    "light": "Светлая",
+    "dark": "Темная",
+    "system": "Системная",
+    "save": "Сохранить",
+    "cancel": "Отмена"
+  }
+}
